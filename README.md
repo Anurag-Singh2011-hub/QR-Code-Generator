@@ -1,1 +1,1 @@
-# QR-Code-Generator
+# Qr-Code-genrator
